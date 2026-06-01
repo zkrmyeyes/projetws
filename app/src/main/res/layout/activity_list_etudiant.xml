@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout : activity_list_etudiant.xml — Lab 9
+    Affiche la liste complète des étudiants récupérée via Volley (GET)
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- ===== BARRE TITRE ===== -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Liste des étudiants"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="#1565C0"
+        android:padding="16dp"/>
+
+    <!-- ===== BOUTON RAFRAÎCHIR ===== -->
+    <Button
+        android:id="@+id/btnRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="🔄 Rafraîchir"
+        android:backgroundTint="#1565C0"
+        android:textColor="@android:color/white"
+        android:layout_margin="8dp"/>
+
+    <!-- ===== LISTE ===== -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>

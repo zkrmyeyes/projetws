@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Style pour les labels du formulaire -->
+    <style name="LabelStyle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">#1565C0</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <!-- Style défini dans le sujet -->
+    <style name="text">
+        <item name="android:textSize">17sp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textColor">@android:color/holo_green_dark</item>
+    </style>
+
+    <style name="input">
+        <item name="android:paddingBottom">20dp</item>
+    </style>
+
+</resources>
